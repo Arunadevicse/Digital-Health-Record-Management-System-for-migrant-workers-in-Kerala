@@ -1,0 +1,6 @@
+{
+  "name": "Kerala Migrant Worker Health Record System",
+  "description": "A comprehensive digital health record management system for migrant workers in Kerala, featuring multilingual health summaries, medical translations, and alignment with Sustainable Development Goals (SDG 3: Good Health & Well-Being and SDG 10: Reduced Inequalities).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
