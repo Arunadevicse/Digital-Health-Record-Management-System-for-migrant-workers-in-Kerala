@@ -1,0 +1,318 @@
+{
+  "workers": [
+    {
+      "id": "KL-MHR-10293",
+      "name": "Subrata Das",
+      "age": 28,
+      "gender": "Male",
+      "homeState": "West Bengal",
+      "languagesSpoken": [
+        "Bengali",
+        "Hindi"
+      ],
+      "phone": "9876543210",
+      "emergencyContact": {
+        "name": "Anjali Das",
+        "relationship": "Wife",
+        "phone": "9876543211"
+      },
+      "bloodGroup": "O+",
+      "allergies": [
+        "Penicillin"
+      ],
+      "chronicConditions": [
+        "None"
+      ],
+      "currentLocationInKerala": "Ernakulam (Kalamassery)",
+      "occupationType": "Construction",
+      "healthSchemeEnrolled": true,
+      "registrationDate": "2026-02-15"
+    },
+    {
+      "id": "KL-MHR-10294",
+      "name": "Jiten Boro",
+      "age": 32,
+      "gender": "Male",
+      "homeState": "Assam",
+      "languagesSpoken": [
+        "Assamese",
+        "Bengali"
+      ],
+      "phone": "8765432109",
+      "emergencyContact": {
+        "name": "Bhaben Boro",
+        "relationship": "Brother",
+        "phone": "8765432108"
+      },
+      "bloodGroup": "A+",
+      "allergies": [
+        "Dust"
+      ],
+      "chronicConditions": [
+        "Mild Asthma"
+      ],
+      "currentLocationInKerala": "Ernakulam (Perumbavoor)",
+      "occupationType": "Plywood Factory",
+      "healthSchemeEnrolled": false,
+      "registrationDate": "2026-03-10"
+    },
+    {
+      "id": "KL-MHR-10295",
+      "name": "Rina Devi",
+      "age": 26,
+      "gender": "Female",
+      "homeState": "Bihar",
+      "languagesSpoken": [
+        "Hindi"
+      ],
+      "phone": "7654321098",
+      "emergencyContact": {
+        "name": "Sanjay Kumar",
+        "relationship": "Husband",
+        "phone": "7654321097"
+      },
+      "bloodGroup": "B-",
+      "allergies": [
+        "None"
+      ],
+      "chronicConditions": [
+        "Anemia"
+      ],
+      "currentLocationInKerala": "Palakkad",
+      "occupationType": "Agriculture",
+      "healthSchemeEnrolled": true,
+      "registrationDate": "2026-04-05"
+    },
+    {
+      "id": "KL-MHR-10296",
+      "name": "Manoj Pradhan",
+      "age": 41,
+      "gender": "Male",
+      "homeState": "Odisha",
+      "languagesSpoken": [
+        "Odia",
+        "Hindi"
+      ],
+      "phone": "6543210987",
+      "emergencyContact": {
+        "name": "Pravat Pradhan",
+        "relationship": "Son",
+        "phone": "6543210986"
+      },
+      "bloodGroup": "AB+",
+      "allergies": [
+        "Sulfonamides"
+      ],
+      "chronicConditions": [
+        "Hypertension"
+      ],
+      "currentLocationInKerala": "Kozhikode",
+      "occupationType": "Construction",
+      "healthSchemeEnrolled": true,
+      "registrationDate": "2026-05-12"
+    },
+    {
+      "name": "harshini",
+      "age": 28,
+      "gender": "Female",
+      "homeState": "West Bengal",
+      "languagesSpoken": [
+        "Hindi"
+      ],
+      "phone": "8746304367",
+      "emergencyContact": {
+        "name": "jeevi",
+        "relationship": "mother",
+        "phone": "8693592762"
+      },
+      "bloodGroup": "O+",
+      "allergies": [
+        "None"
+      ],
+      "chronicConditions": [
+        "None"
+      ],
+      "currentLocationInKerala": "Ernakulam (Kochi/Perumbavoor)",
+      "occupationType": "Construction & Masonry",
+      "healthSchemeEnrolled": false,
+      "id": "KL-MHR-10297",
+      "registrationDate": "2026-07-14"
+    }
+  ],
+  "healthRecords": [
+    {
+      "id": "HR-98102",
+      "workerId": "KL-MHR-10293",
+      "date": "2026-05-10",
+      "clinicLocation": "Primary Health Centre, Kalamassery",
+      "symptoms": "Dry cough, mild breathlessness after construction shifts, irritation in throat.",
+      "symptomsTranslated": "Dry cough and chest discomfort related to dust.",
+      "diagnosis": "Occupational Bronchitis / Dust Inhalation Exposure",
+      "vitals": {
+        "bloodPressure": "128/82",
+        "heartRate": 78,
+        "temperature": 98.6,
+        "weight": 62
+      },
+      "occupationalHazardRisk": "Medium",
+      "treatmentAdvice": "Avoid dust exposure, use N95 safety mask at site. Inhale steam daily. Salbutamol inhaler to be used only if breathlessness worsens.",
+      "treatmentAdviceTranslated": {
+        "language": "Bengali",
+        "translation": "ধুলোবালি থেকে দূরে থাকুন, কাজের জায়গায় অবশ্যই N95 সেফটি মাস্ক ব্যবহার করবেন। প্রতিদিন গরম জলের ভাপ (steam) নেবেন। শ্বাসকষ্ট বাড়লে তবেই সালবুটামল ইনহেলার ব্যবহার করবেন।"
+      },
+      "prescribedMedications": [
+        {
+          "name": "Levocetirizine 5mg",
+          "dosage": "0-0-1",
+          "duration": "5 days",
+          "notes": "Night, after food"
+        },
+        {
+          "name": "Salbutamol Inhaler 100mcg",
+          "dosage": "As needed",
+          "duration": "1 month",
+          "notes": "Max 4 puffs a day"
+        }
+      ],
+      "followUpRequired": true,
+      "followUpDate": "2026-05-24",
+      "sdg3Indicators": {
+        "vaccinationUpToDate": true,
+        "workplaceHygieneAwareness": true,
+        "mentalHealthScreeningPassed": true
+      }
+    },
+    {
+      "id": "HR-98103",
+      "workerId": "KL-MHR-10294",
+      "date": "2026-06-01",
+      "clinicLocation": "Mobile Medical Unit, Perumbavoor",
+      "symptoms": "Laceration on right index finger from plywood machinery, bleeding controlled, pain.",
+      "symptomsTranslated": "Machinery-related minor cut wound on finger.",
+      "diagnosis": "Superficial cut wound, no tendon involvement",
+      "vitals": {
+        "bloodPressure": "120/80",
+        "heartRate": 85,
+        "temperature": 99.1,
+        "weight": 68
+      },
+      "occupationalHazardRisk": "High",
+      "treatmentAdvice": "Keep the wound dry and bandaged. Clean daily with antiseptic. Complete antibiotic course.",
+      "treatmentAdviceTranslated": {
+        "language": "Assamese",
+        "translation": "ঘাডো শুকান আৰু বান্ধি ৰাখিব। প্ৰতিদিন এণ্টিচেপ্টিক দি পৰিষ্কাৰ কৰিব। এন্টিবায়োটিকৰ ক'ৰ্চ সম্পূৰ্ণ কৰিব।"
+      },
+      "prescribedMedications": [
+        {
+          "name": "Amoxicillin 500mg",
+          "dosage": "1-0-1",
+          "duration": "5 days",
+          "notes": "After food"
+        },
+        {
+          "name": "Paracetamol 650mg",
+          "dosage": "1-0-1",
+          "duration": "3 days",
+          "notes": "For pain"
+        },
+        {
+          "name": "Tetanus Toxoid Vaccine (0.5ml IM)",
+          "dosage": "Once",
+          "duration": "Completed",
+          "notes": "Administered at clinic"
+        }
+      ],
+      "followUpRequired": false,
+      "sdg3Indicators": {
+        "vaccinationUpToDate": true,
+        "workplaceHygieneAwareness": true,
+        "mentalHealthScreeningPassed": true
+      }
+    },
+    {
+      "id": "HR-98104",
+      "workerId": "KL-MHR-10295",
+      "date": "2026-06-15",
+      "clinicLocation": "Community Health Centre, Palakkad",
+      "symptoms": "General fatigue, dizziness, pallor, mild headache during midday agriculture work.",
+      "symptomsTranslated": "Fatigue, anemia screening.",
+      "diagnosis": "Iron Deficiency Anemia (Moderate)",
+      "vitals": {
+        "bloodPressure": "105/65",
+        "heartRate": 72,
+        "temperature": 98.2,
+        "weight": 50
+      },
+      "occupationalHazardRisk": "Low",
+      "treatmentAdvice": "Take iron supplements daily. Increase green leafy vegetables, beetroot, and iron-rich diet. Do not work in extreme midday heat without drinking water.",
+      "treatmentAdviceTranslated": {
+        "language": "Hindi",
+        "translation": "रोजाना आयरन की दवा लें। हरी पत्तेदार सब्जियां, चुकंदर और आयरन से भरपूर भोजन खाएं। दोपहर की तेज धूप में बिना पानी पिए काम न करें।"
+      },
+      "prescribedMedications": [
+        {
+          "name": "Iron & Folic Acid tablet",
+          "dosage": "0-0-1",
+          "duration": "3 months",
+          "notes": "Night, after food. Avoid milk/tea with pill."
+        },
+        {
+          "name": "Vitamin C 500mg",
+          "dosage": "1-0-0",
+          "duration": "1 month",
+          "notes": "Helps iron absorption"
+        }
+      ],
+      "followUpRequired": true,
+      "followUpDate": "2026-07-15",
+      "sdg3Indicators": {
+        "vaccinationUpToDate": true,
+        "workplaceHygieneAwareness": true,
+        "mentalHealthScreeningPassed": true
+      }
+    },
+    {
+      "id": "HR-98105",
+      "workerId": "KL-MHR-10296",
+      "date": "2026-07-02",
+      "clinicLocation": "General Hospital, Kozhikode",
+      "symptoms": "Occasional occipital headache, palpitations, fatigue. History of hypertension, ran out of medicines 2 weeks ago.",
+      "symptomsTranslated": "Hypertension follow-up, lack of medication continuity.",
+      "diagnosis": "Hypertension Stage-2 (Uncontrolled due to non-adherence)",
+      "vitals": {
+        "bloodPressure": "162/98",
+        "heartRate": 88,
+        "temperature": 98.4,
+        "weight": 74
+      },
+      "occupationalHazardRisk": "Medium",
+      "treatmentAdvice": "Strict medication adherence. Reduce salt intake in meals. Avoid heavy lifting in hot weather until BP stabilizes. Return for BP check in 2 weeks.",
+      "treatmentAdviceTranslated": {
+        "language": "Odia",
+        "translation": "ନିୟମିତ ଭାବେ ରକ୍ତଚାପ ଔଷଧ ଖାଆନ୍ତୁ। ଖାଦ୍ୟରେ ଲୁଣ ପରିମାଣ କମାନ୍ତୁ। ରକ୍ତଚାପ ସ୍ଥିର ହେବା ପର୍ଯ୍ୟନ୍ତ ଗରମ ପାଣିପାଗରେ ଭାରୀ କାମ କରନ୍ତୁ ନାହିଁ। ଦୁଇ ସପ୍ତାହ ପରେ ଚେକ୍-ଅପ୍ କରନ୍ତୁ।"
+      },
+      "prescribedMedications": [
+        {
+          "name": "Amlodipine 5mg",
+          "dosage": "1-0-0",
+          "duration": "1 month",
+          "notes": "Morning, after food"
+        },
+        {
+          "name": "Telmisartan 40mg",
+          "dosage": "0-0-1",
+          "duration": "1 month",
+          "notes": "Night, after food"
+        }
+      ],
+      "followUpRequired": true,
+      "followUpDate": "2026-07-16",
+      "sdg3Indicators": {
+        "vaccinationUpToDate": true,
+        "workplaceHygieneAwareness": true,
+        "mentalHealthScreeningPassed": true
+      }
+    }
+  ],
+  "translationHistory": []
+}
